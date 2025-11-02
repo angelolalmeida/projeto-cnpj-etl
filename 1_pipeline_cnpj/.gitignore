@@ -1,0 +1,6 @@
+.env# Arquivos de ambiente
+.env
+
+# Pastas de cache do Python
+__pycache__/
+*.pyc
